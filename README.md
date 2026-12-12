@@ -1,3 +1,7 @@
+> **My fork of [the MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)**
+>
+> I opened two pull requests for Windows. One [keeps JSON-RPC messages on stdout LF-only](https://github.com/modelcontextprotocol/python-sdk/pull/2757) so Python doesn't add a carriage return. The other [launches `npx` directly](https://github.com/modelcontextprotocol/python-sdk/pull/2748) when `mcp dev` starts the Inspector.
+
 # MCP Python SDK
 
 <div align="center">
